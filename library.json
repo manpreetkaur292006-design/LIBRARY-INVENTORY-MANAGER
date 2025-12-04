@@ -1,0 +1,38 @@
+[
+  {
+    "title": "computational mathematics",
+    "author": "N.P.Bali",
+    "isbn": "NP1",
+    "status": "available"
+  },
+  {
+    "title": "computer fundamentals",
+    "author": "sumita arora",
+    "isbn": "SA1",
+    "status": "available"
+  },
+  {
+    "title": "python programming language",
+    "author": "Preet Aroa",
+    "isbn": "PA!",
+    "status": "available"
+  },
+  {
+    "title": "computational mathematics",
+    "author": "N.P.Bali",
+    "isbn": "123NP",
+    "status": "available"
+  },
+  {
+    "title": "engineering physics",
+    "author": "S.L.Arora",
+    "isbn": "234SL",
+    "status": "available"
+  },
+  {
+    "title": "linux basics",
+    "author": "Sultan chand publications",
+    "isbn": "123SCP",
+    "status": "available"
+  }
+]
